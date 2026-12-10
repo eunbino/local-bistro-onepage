@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>온기 키친 · 서울 성동구 한식 다이닝 | 원페이지 데모</title>
+<meta name="description" content="서울 성동구 성수동의 작은 한식 다이닝, 온기 키친. 제철 재료로 매일 차리는 메뉴와 공간, 예약 문의를 한 페이지에서 확인하세요. (반응형 원페이지 웹사이트 포트폴리오 데모)" />
+<meta name="theme-color" content="#f7f1e8" />
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="온기 키친 · 천천히, 제대로 차린 한 끼" />
+<meta property="og:description" content="서울 성동구 한식 다이닝 원페이지 데모 사이트 — 반응형 웹사이트 포트폴리오." />
+<meta property="og:image" content="assets/img/hero.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23b4552f'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23fff8ef' font-family='serif'%3E온%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "온기 키친",
+  "description": "제철 재료로 매일 메뉴를 바꾸는 서울 성동구의 작은 한식 다이닝 (포트폴리오 데모)",
+  "servesCuisine": "한식",
+  "priceRange": "₩₩",
+  "telephone": "+82-2-000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "성수이로 12, 1층",
+    "addressLocality": "성동구",
+    "addressRegion": "서울특별시",
+    "addressCountry": "KR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "11:30", "closes": "22:00" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<div class="demo-strip">
+  <span class="demo-strip__dot" aria-hidden="true"></span>
+  <p>포트폴리오 데모 사이트입니다 · 가상의 브랜드·메뉴·연락처로 제작되었습니다</p>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="#top" aria-label="온기 키친 홈으로">
+      <span class="brand__mark" aria-hidden="true">온</span>
+      <span class="brand__text">
+        <strong>온기 키친</strong>
+        <small>ONGGI KITCHEN · SEOUL</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="주 메뉴">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#story">소개</a></li>
+        <li><a class="nav__link" href="#menu">메뉴</a></li>
+        <li><a class="nav__link" href="#space">공간</a></li>
+        <li><a class="nav__link" href="#visit">오시는 길</a></li>
+        <li class="nav__cta"><a class="btn btn--solid btn--sm" href="#reserve">예약 문의</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="다크 모드로 전환" aria-pressed="false">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.4v2.6M12 19v2.6M2.4 12h2.6M19 12h2.6M5.2 5.2l1.9 1.9M16.9 16.9l1.9 1.9M18.8 5.2l-1.9 1.9M7.1 16.9l-1.9 1.9"/></g></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.6 8.6 0 1 0 10.4 10.4Z"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primaryNav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="assets/img/hero.jpg" alt="따뜻한 조명 아래 정갈하게 차려진 온기 키친의 한 상" width="1536" height="1024" fetchpriority="high" />
+      <div class="hero__scrim" aria-hidden="true"></div>
+    </div>
+
+    <div class="wrap hero__content">
+      <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 서울 성동구 · 한식 다이닝</p>
+      <h1 class="hero__title">천천히,<br /><em>제대로</em> 차린 한 끼</h1>
+      <p class="hero__lede">제철 재료로 매일 조금씩 달라지는 메뉴. 오늘의 온도를 그릇에 담아 냅니다.</p>
+
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#reserve">예약 문의하기</a>
+        <a class="btn btn--ghost" href="#menu">메뉴 둘러보기</a>
+      </div>
+
+      <dl class="hero__facts">
+        <div class="fact">
+          <dt>오늘 영업</dt>
+          <dd><span class="status" id="openStatus" data-state="closed"><span class="status__dot" aria-hidden="true"></span><span id="openStatusText">확인 중</span></span></dd>
+        </div>
+        <div class="fact">
+          <dt>영업시간</dt>
+          <dd>화–일 11:30 – 22:00</dd>
+        </div>
+        <div class="fact">
+          <dt>휴무</dt>
+          <dd>매주 월요일</dd>
+        </div>
+        <div class="fact">
+          <dt>예약</dt>
+          <dd>4인 이상 전화 예약</dd>
+        </div>
+      </dl>
+    </div>
+
+    <a class="hero__scroll" href="#story" aria-label="아래로 스크롤"><span aria-hidden="true"></span></a>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <div class="story__media reveal">
+        <img src="assets/img/interior.jpg" alt="원목 카운터와 펜던트 조명이 놓인 온기 키친 내부" width="1200" height="800" loading="lazy" decoding="async" />
+        <div class="story__badge">
+          <strong>2019</strong>
+          <span>성수동에서<br />시작한 작은 부엌</span>
+        </div>
+      </div>
+
+      <div class="story__body reveal">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 우리가 하는 일</p>
+        <h2 class="section__title" id="storyTitle">재료를 고르는 일부터<br />마지막 한 그릇까지</h2>
+        <p class="section__text">
+          온기 키친은 매일 아침 시장에서 그날 쓸 채소를 고릅니다. 김치는 열흘에 한 번,
+          육수는 매일 새로. 화려한 플레이팅보다 손끝의 온도가 남는 음식을 만듭니다.
+        </p>
+        <p class="section__text">
+          6년째 같은 자리에서, 단골의 취향을 기억하는 작은 다이닝입니다.
+        </p>
+
+        <ul class="stats">
+          <li><strong>6년</strong><span>한 자리에서</span></li>
+          <li><strong>32석</strong><span>넉넉한 간격</span></li>
+          <li><strong>매일</strong><span>바뀌는 반찬</span></li>
+          <li><strong>100%</strong><span>국내산 쌀·채소</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="section section--muted" id="menu" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 오늘의 메뉴</p>
+        <h2 class="section__title" id="menuTitle">계절이 바뀌면<br />메뉴도 바뀝니다</h2>
+        <p class="section__text section__text--center">아래는 대표 메뉴입니다. 실제 운영 시 POS·재고 데이터와 연동해 자동으로 갱신할 수 있습니다.</p>
+      </header>
+
+      <div class="tabs reveal" role="tablist" aria-label="메뉴 카테고리">
+        <button class="tab is-active" role="tab" id="tab-signature" aria-selected="true" aria-controls="panel-signature" data-tab="signature">시그니처</button>
+        <button class="tab" role="tab" id="tab-brunch" aria-selected="false" aria-controls="panel-brunch" data-tab="brunch" tabindex="-1">브런치</button>
+        <button class="tab" role="tab" id="tab-dessert" aria-selected="false" aria-controls="panel-dessert" data-tab="dessert" tabindex="-1">디저트</button>
+        <button class="tab" role="tab" id="tab-drink" aria-selected="false" aria-controls="panel-drink" data-tab="drink" tabindex="-1">음료</button>
+      </div>
+
+      <div class="menu-panels">
+        <div class="menu-panel is-active" id="panel-signature" role="tabpanel" aria-labelledby="tab-signature">
+          <article class="dish dish--feature">
+            <div class="dish__media"><img src="assets/img/dish-pasta.jpg" alt="고추장 크림 파스타" width="900" height="600" loading="lazy" decoding="async" /></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>고추장 크림 파스타</h3><span class="dish__price">16,000원</span></div>
+              <p>3년 숙성 고추장과 생크림, 집에서 뽑은 생면. 은근히 매콤한 온기 키친의 대표 메뉴.</p>
+              <ul class="tags"><li>매콤</li><li>대표</li></ul>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>온기 보쌈 정식</h3><span class="dish__price">24,000원</span></div>
+            <p>저온에서 8시간 익힌 수육과 직접 담근 김치, 쌈 채소 7종.</p>
+            <ul class="tags"><li>2인 추천</li><li>점심 한정</li></ul>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>들기름 메밀 비빔국수</h3><span class="dish__price">13,000원</span></div>
+            <p>국산 메밀면에 들기름과 김가루, 제철 채소를 올린 담백한 한 그릇.</p>
+            <ul class="tags"><li>담백</li></ul>
+          </article>
+        </div>
+
+        <div class="menu-panel" id="panel-brunch" role="tabpanel" aria-labelledby="tab-brunch" hidden>
+          <article class="dish dish--feature">
+            <div class="dish__media"><img src="assets/img/dish-brunch.jpg" alt="제철 채소 브런치 플레이트" width="900" height="900" loading="lazy" decoding="async" /></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>제철 채소 브런치 플레이트</h3><span class="dish__price">15,000원</span></div>
+              <p>구운 제철 채소와 부드러운 스크램블, 사워도우 토스트. 주말 11:30 – 15:00 한정.</p>
+              <ul class="tags"><li>주말 한정</li><li>채식 가능</li></ul>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>대추 리코타 샐러드</h3><span class="dish__price">12,000원</span></div>
+            <p>국산 대추를 졸인 드레싱과 직접 만든 리코타, 유기농 잎채소.</p>
+            <ul class="tags"><li>채식</li></ul>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>수제 리코타 토스트</h3><span class="dish__price">9,000원</span></div>
+            <p>두툼한 사워도우에 리코타와 꿀, 통후추를 올려 구운 토스트.</p>
+            <ul class="tags"><li>가벼운 한 끼</li></ul>
+          </article>
+        </div>
+
+        <div class="menu-panel" id="panel-dessert" role="tabpanel" aria-labelledby="tab-dessert" hidden>
+          <article class="dish dish--feature">
+            <div class="dish__media"><img src="assets/img/dish-dessert.jpg" alt="인절미 티라미수" width="900" height="720" loading="lazy" decoding="async" /></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>인절미 티라미수</h3><span class="dish__price">7,500원</span></div>
+              <p>마스카포네 크림과 국산 콩고물, 쫀득한 인절미를 겹겹이 쌓았습니다.</p>
+              <ul class="tags"><li>시그니처</li></ul>
+            </div>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>흑임자 크림 브륄레</h3><span class="dish__price">7,000원</span></div>
+            <p>고소한 흑임자 커스터드에 설탕을 태워 바삭하게 마감했습니다.</p>
+            <ul class="tags"><li>달지 않음</li></ul>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>제철 과일 크림치즈 케이크</h3><span class="dish__price">8,000원</span></div>
+            <p>그날 들어온 과일로 바뀌는 노릴드 케이크. 미리 예약해 주세요.</p>
+            <ul class="tags"><li>예약 한정</li></ul>
+          </article>
+        </div>
+
+        <div class="menu-panel" id="panel-drink" role="tabpanel" aria-labelledby="tab-drink" hidden>
+          <article class="dish">
+            <div class="dish__top"><h3>대추 생강 라떼</h3><span class="dish__price">6,500원</span></div>
+            <p>대추를 직접 달여 만든 시럽에 생강 향을 더했습니다. 디카페인.</p>
+            <ul class="tags"><li>따뜻한</li></ul>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>유자 에이드</h3><span class="dish__price">6,500원</span></div>
+            <p>고흥 유자로 담근 청에 탄산수를 더한 상큼한 한 잔.</p>
+            <ul class="tags"><li>아이스</li></ul>
+          </article>
+          <article class="dish">
+            <div class="dish__top"><h3>핸드드립 · 싱글 오리진</h3><span class="dish__price">5,500원</span></div>
+            <p>매달 바뀌는 스페셜티 원두를 직접 내려 드립니다.</p>
+            <ul class="tags"><li>산미 약함</li></ul>
+          </article>
+        </div>
+      </div>
+
+      <p class="menu__note">표시 가격은 부가세 포함입니다. 재료 수급에 따라 일부 메뉴가 변경될 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- Space -->
+  <section class="section" id="space" aria-labelledby="spaceTitle">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 공간</p>
+        <h2 class="section__title" id="spaceTitle">작은 단체석과<br />넓은 창가 자리</h2>
+        <p class="section__text section__text--center">원목 테이블 8개, 최대 10인 단체석. 대화가 잘 들리는 조도를 고집합니다.</p>
+      </header>
+
+      <div class="space-grid reveal">
+        <figure class="space-card space-card--wide">
+          <img src="assets/img/interior.jpg" alt="펜던트 조명 아래 원목 테이블이 놓인 실내" width="1200" height="800" loading="lazy" decoding="async" />
+          <figcaption><strong>홀</strong><span>8개 테이블 · 24석</span></figcaption>
+        </figure>
+        <figure class="space-card">
+          <img src="assets/img/dish-dessert.jpg" alt="디저트와 함께 나오는 커피" width="900" height="720" loading="lazy" decoding="async" />
+          <figcaption><strong>창가 자리</strong><span>2인 · 노트북 환영</span></figcaption>
+        </figure>
+        <figure class="space-card">
+          <img src="assets/img/dish-brunch.jpg" alt="제철 채소가 담긴 브런치 플레이트" width="900" height="900" loading="lazy" decoding="async" />
+          <figcaption><strong>단체석</strong><span>최대 10인 · 예약 필수</span></figcaption>
+        </figure>
+      </div>
+
+      <ul class="features reveal">
+        <li>
+          <h3>예약 플로우</h3>
+          <p>전화·인스타 DM으로 들어온 문의를 한 곳에서 확인하고, 확정 여부를 문자로 회신합니다.</p>
+        </li>
+        <li>
+          <h3>단체·대관</h3>
+          <p>10인 이상 단체 및 브랜드 촬영 대관은 별도 견적으로 진행합니다.</p>
+        </li>
+        <li>
+          <h3>주차</h3>
+          <p>건물 지하 2시간 무료. 만차 시 인근 공영주차장을 안내드립니다.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Visit -->
+  <section class="section section--muted" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap visit">
+      <div class="visit__body reveal">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 오시는 길</p>
+        <h2 class="section__title" id="visitTitle">성수이로를 따라<br />한 블록 들어오세요</h2>
+
+        <address class="visit__address">
+          서울특별시 성동구 성수이로 12, 1층 <span class="demo-inline">(데모 주소)</span>
+        </address>
+
+        <div class="visit__row">
+          <button class="btn btn--outline btn--sm" id="copyAddress" type="button" data-address="서울특별시 성동구 성수이로 12, 1층">
+            주소 복사
+          </button>
+          <a class="btn btn--ghost btn--sm" href="mailto:hello@onggikitchen.example?subject=%EC%98%88%EC%95%BD%20%EB%AC%B8%EC%9D%98">메일로 문의</a>
+        </div>
+
+        <table class="hours">
+          <caption>영업시간</caption>
+          <tbody>
+            <tr><th scope="row">화 – 금</th><td>11:30 – 22:00 <span class="muted">(브레이크 15:00 – 17:00)</span></td></tr>
+            <tr><th scope="row">토 – 일</th><td>11:30 – 22:00 <span class="muted">(브런치 11:30 – 15:00)</span></td></tr>
+            <tr><th scope="row">월요일</th><td class="muted">정기 휴무</td></tr>
+            <tr><th scope="row">라스트 오더</th><td>21:30</td></tr>
+          </tbody>
+        </table>
+
+        <p class="visit__transit">
+          <strong>지하철</strong> 2호선 성수역 3번 출구 도보 6분 · <strong>버스</strong> 성수사거리 정류장 하차
+        </p>
+      </div>
+
+      <div class="map reveal" aria-label="위치 안내 지도 (데모)">
+        <svg class="map__svg" viewBox="0 0 520 420" role="img" aria-labelledby="mapTitle">
+          <title id="mapTitle">성수이로 주변 약도 — 온기 키친 위치 표시</title>
+          <rect width="520" height="420" rx="18" fill="var(--map-bg)" />
+          <g stroke="var(--map-road)" stroke-width="16" stroke-linecap="round">
+            <path d="M-20 300 H540" />
+            <path d="M120 -20 V440" />
+            <path d="M400 -20 V440" />
+          </g>
+          <g stroke="var(--map-road-thin)" stroke-width="7" stroke-linecap="round">
+            <path d="M-20 120 H540" />
+            <path d="M-20 200 H540" />
+            <path d="M250 120 V300" />
+          </g>
+          <path d="M120 300 C180 300 200 250 250 250 C300 250 330 200 400 200" fill="none" stroke="var(--map-water)" stroke-width="9" stroke-linecap="round" stroke-dasharray="1 0" />
+          <text x="300" y="330" class="map__label">성수이로</text>
+          <text x="132" y="60" class="map__label" transform="rotate(90 132 60)">달구벌대로</text>
+          <text x="410" y="60" class="map__label" transform="rotate(90 410 60)">동일로</text>
+          <text x="150" y="255" class="map__label map__label--water">중랑천</text>
+          <g class="map__pin" transform="translate(268 232)">
+            <circle r="26" class="map__pin-halo" />
+            <path d="M0 -16c-8.8 0-16 7-16 15.6C-16 10 0 24 0 24s16-14 16-24.4C16-9 8.8-16 0-16Z" class="map__pin-body" />
+            <circle cy="0" r="5.4" class="map__pin-dot" />
+            <text x="26" y="6" class="map__label map__label--pin">온기 키친</text>
+          </g>
+        </svg>
+        <p class="map__caption">약도는 데모용으로 단순화한 그림입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section class="section reserve" id="reserve" aria-labelledby="reserveTitle">
+    <div class="wrap reserve__grid">
+      <div class="reserve__intro reveal">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 예약 문의</p>
+        <h2 class="section__title" id="reserveTitle">날짜와 인원만<br />남겨 주세요</h2>
+        <p class="section__text">
+          영업시간 내 확인 후 30분 안에 문자로 회신드립니다. 4인 이상, 단체 예약은 전화가 가장 빠릅니다.
+        </p>
+        <ul class="reserve__list">
+          <li><span aria-hidden="true">01</span> 문의 내용을 남깁니다</li>
+          <li><span aria-hidden="true">02</span> 매장에서 확인 후 회신</li>
+          <li><span aria-hidden="true">03</span> 확정 문자 수신</li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="reserveForm" novalidate>
+        <div class="form__note" role="note">
+          <strong>데모 폼</strong> — 실제로 전송되지 않습니다. 전송 없이 입력값 검증과 요약 UI만 동작합니다.
+        </div>
+
+        <div class="field">
+          <label for="name">성함 <span class="req" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="홍길동" required minlength="2" aria-describedby="nameError" />
+          <p class="error" id="nameError" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="phone">연락처 <span class="req" aria-hidden="true">*</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-1234-5678" required aria-describedby="phoneError" />
+          <p class="error" id="phoneError" aria-live="polite"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="date">방문 날짜 <span class="req" aria-hidden="true">*</span></label>
+            <input id="date" name="date" type="date" required aria-describedby="dateError" />
+            <p class="error" id="dateError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="time">시간 <span class="req" aria-hidden="true">*</span></label>
+            <select id="time" name="time" required aria-describedby="timeError">
+              <option value="">선택</option>
+              <option>11:30</option><option>12:00</option><option>12:30</option>
+              <option>13:00</option><option>18:00</option><option>18:30</option>
+              <option>19:00</option><option>19:30</option><option>20:00</option>
+            </select>
+            <p class="error" id="timeError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="party">인원 <span class="req" aria-hidden="true">*</span></label>
+            <select id="party" name="party" required aria-describedby="partyError">
+              <option value="">선택</option>
+              <option>1명</option><option>2명</option><option>3명</option><option>4명</option>
+              <option>5명</option><option>6명</option><option>7명</option><option>8명</option><option>10명 이상</option>
+            </select>
+            <p class="error" id="partyError" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="memo">요청 사항 <span class="muted">(선택)</span></label>
+          <textarea id="memo" name="memo" rows="3" maxlength="200" placeholder="알레르기, 유아 의자, 기념일 등"></textarea>
+          <p class="hint"><span id="memoCount">0</span> / 200자</p>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="agree" name="agree" required />
+          <span>개인정보 수집·이용에 동의합니다. (데모: 실제 저장되지 않습니다)</span>
+        </label>
+        <p class="error" id="agreeError" aria-live="polite"></p>
+
+        <button class="btn btn--solid btn--block" type="submit">예약 문의 보내기</button>
+
+        <div class="form-result" id="formResult" hidden tabindex="-1">
+          <h3>문의 내용이 준비되었습니다</h3>
+          <p class="form-result__note">아래 내용을 복사해 매장에 전달하는 방식으로 실제 문의를 보낼 수 있습니다.</p>
+          <pre class="form-result__pre" id="resultText"></pre>
+          <div class="form-result__actions">
+            <button class="btn btn--outline btn--sm" type="button" id="copyResult">내용 복사</button>
+            <button class="btn btn--ghost btn--sm" type="button" id="editResult">수정하기</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__mark" aria-hidden="true">온</span>
+      <div>
+        <strong>온기 키친</strong>
+        <p>서울특별시 성동구 성수이로 12, 1층<br />화–일 11:30 – 22:00 · 월요일 휴무</p>
+      </div>
+    </div>
+    <nav class="site-footer__nav" aria-label="바로가기">
+      <a href="#menu">메뉴</a>
+      <a href="#space">공간</a>
+      <a href="#visit">오시는 길</a>
+      <a href="#reserve">예약 문의</a>
+    </nav>
+    <p class="site-footer__legal">
+      © <span id="year">2026</span> 온기 키친. 본 페이지는 <strong>반응형 원페이지 웹사이트 포트폴리오 데모</strong>로,
+      등장하는 상호·주소·메뉴·연락처는 모두 가상입니다.
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
