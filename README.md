@@ -11,9 +11,11 @@
 
 ## 미리보기
 
-| 라이트 모드 | 다크 모드 |
+| 라이트 모드 (히어로) | 다크 모드 (메뉴) |
 | --- | --- |
-| ![라이트 모드 데모](docs/preview-light.png) | ![다크 모드 데모](docs/preview-dark.png) |
+| ![라이트 모드 데모](docs/preview-light.jpg) | ![다크 모드 데모](docs/preview-dark.jpg) |
+
+- 라이브 데모: https://eunbino.github.io/local-bistro-onepage/
 
 ---
 
