@@ -1,6 +1,5 @@
 # local-bistro-onepage
 
-[Korean](README.ko.md)
 
 A responsive one-page business website template for small shops and
 restaurants. Plain HTML, CSS and vanilla JavaScript — no framework, no CDN,
