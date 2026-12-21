@@ -1,21 +1,18 @@
 # local-bistro-onepage
 
-소상공인·매장용 반응형 원페이지 비즈니스 웹사이트 템플릿입니다.
-프레임워크·CDN·외부 폰트 없이 순수 HTML / CSS / JavaScript로 만들었고,
-`index.html`을 열면 바로 동작합니다.
+[English](README.en.md)
 
-> 데모입니다. 등장하는 상호(온기 키친)·주소·메뉴·연락처·사진은 모두 가상의 내용이며,
-> 실제 매장이 아닙니다.
+소상공인·매장용 반응형 원페이지 비즈니스 웹사이트 템플릿입니다. 프레임워크·CDN·외부 폰트 없이 순수 HTML / CSS / JavaScript로 만들었고 `index.html`을 열면 바로 동작합니다.
 
-## 미리보기
+> 데모입니다. 등장하는 상호(온기 키친)·주소·메뉴·연락처·사진은 모두 가상의 내용이며 실제 매장이 아닙니다.
 
 | 라이트 모드 (히어로) | 다크 모드 (메뉴) |
 | --- | --- |
 | ![라이트 모드 데모](docs/preview-light.jpg) | ![다크 모드 데모](docs/preview-dark.jpg) |
 
-- 라이브 데모: https://eunbino.github.io/local-bistro-onepage/
+라이브 데모: <https://eunbino.github.io/local-bistro-onepage/>
 
-## 구성
+## 화면에 들어 있는 것
 
 | 영역 | 내용 |
 | --- | --- |
@@ -49,7 +46,7 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-## 구조
+## 파일 구성
 
 ```
 local-bistro-onepage/
@@ -74,8 +71,7 @@ local-bistro-onepage/
 | 색상 | `assets/css/style.css`의 `:root` / `[data-theme="dark"]` 변수 (`--accent`로 브랜드 색 변경) |
 | 사진 | `assets/img/` 파일 교체 (권장: 가로 1600px, JPEG 85% 이하) |
 
-예약 폼은 별도 백엔드 없이 입력값을 검증해 문의 요약을 만들고 클립보드로 복사합니다.
-실제 전송이 필요하면 Formspree·Google Apps Script·자체 API 등으로 `main.js`의 `submit` 핸들러를 교체하면 됩니다.
+예약 폼은 별도 백엔드 없이 입력값을 검증해 문의 요약을 만들고 클립보드로 복사합니다. 실제 전송이 필요하면 Formspree·Google Apps Script·자체 API 등으로 `main.js`의 `submit` 핸들러를 교체하면 됩니다.
 
 ## GitHub Pages 배포
 
@@ -94,17 +90,4 @@ gh repo create local-bistro-onepage --public --source=. --push
 - 외부 네트워크 요청 0건 (폰트·아이콘·이미지 모두 로컬)
 - 모바일 레이아웃은 360·390·768·1024px 브레이크포인트로 구성 (CSS 미디어 쿼리 3단)
 
-## 라이선스
-
-MIT © eunbino
-
----
-
-### English summary
-
-A responsive single-page business website template for small businesses, built with
-plain HTML, CSS and vanilla JavaScript: no frameworks, no CDN, no build step.
-It includes a live open/closed status widget, tabbed menu, inline-SVG map, a client-side
-reservation form with validation and a copyable summary, light/dark theming with
-`localStorage`, accessibility affordances and JSON-LD structured data. The brand, menu,
-address and contact details are fictional demo content.
+MIT License · [이슈](https://github.com/eunbino/local-bistro-onepage/issues) · 문의 bidscope.kr@gmail.com
