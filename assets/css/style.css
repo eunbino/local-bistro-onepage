@@ -146,7 +146,6 @@ table { border-collapse: collapse; }
 }
 
 .muted { color: var(--muted); }
-.demo-inline { font-size: .82em; color: var(--muted); font-weight: 500; }
 
 /* Buttons */
 .btn {
@@ -195,28 +194,6 @@ table { border-collapse: collapse; }
 .btn--outline:hover { border-color: var(--accent); color: var(--accent); }
 
 /* 3. Header / nav ---------------------------------------- */
-.demo-strip {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 7px 16px;
-  background: var(--text);
-  color: var(--bg);
-  font-size: .74rem;
-  letter-spacing: .02em;
-  text-align: center;
-}
-.demo-strip__dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  flex: 0 0 auto;
-  animation: pulse 2.6s ease-in-out infinite;
-}
-.demo-strip p { opacity: .92; }
-
 .site-header {
   position: sticky;
   top: 0;
@@ -985,7 +962,6 @@ html[data-theme="dark"] .tags li { color: var(--accent); }
   .form { padding: 22px; border-radius: var(--radius); }
   .tabs { gap: 6px; }
   .tab { padding: 9px 16px; font-size: .82rem; }
-  .demo-strip { font-size: .68rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1001,7 +977,7 @@ html[data-theme="dark"] .tags li { color: var(--accent); }
 }
 
 @media print {
-  .demo-strip, .site-header, .hero__scroll, .form, .site-footer__nav { display: none; }
+  .site-header, .hero__scroll, .form, .site-footer__nav { display: none; }
   body { background: #fff; color: #000; }
   .hero { min-height: auto; color: #000; }
   .hero__media, .hero__scrim { display: none; }
